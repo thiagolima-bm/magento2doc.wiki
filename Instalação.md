@@ -4,15 +4,15 @@ A lista de pre requisitos para instalar o magento você pode ver aqui no site do
 
 * Download
 
-    Faça o download da versão mais atualizada em: https://magento.com/tech-resources/download
-    Extraia os arquivos na raiz do seu diretório web
-    Instale o magento utilizado o passo a passo ou utilize a linha de comando
-    Faça o upgrade da aplicação e dos componentes utilizando o composer e a linha de comando
+    1. Faça o download da versão mais atualizada em: https://magento.com/tech-resources/download
+    2. Extraia os arquivos na raiz do seu diretório web
+    3. Instale o magento utilizado o passo a passo ou utilize a linha de comando ou faça o upgrade da aplicação e dos componentes utilizando o composer e a linha de comando
 
 * Composer
-
     Crie um projeto composer que contenha a lista de componentes que serão usados
-    Utilize o composer para atualizar as dependências de pacotes, utilize composer create-project para pegar pacote Magento
+    Utilize o composer para atualizar as dependências de pacotes, utilize composer create-project para pegar pacote Magento `composer create-project --repository-url=https://repo.magento.com/ magento/project-community-edition .
+`
+
     Instale o magento utilizado o passo a passo ou utilize a linha de comando
     Faça o upgrade da aplicação e dos componentes utilizando o composer e a linha de comando
 
