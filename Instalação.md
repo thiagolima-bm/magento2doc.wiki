@@ -11,7 +11,7 @@ A lista de pre requisitos para instalar o magento você pode ver aqui no site do
 * Composer
     1. `composer create-project --repository-url=https://repo.magento.com/ magento/project-community-edition .`
     2. `cd project-community-edition`
-    3. `php bin/magento setup:install --base-url=http://m2.wishtech.com.br/ \
+    3. `php bin/magento setup:install --base-url=http://urldasualoja.com.br/ \
 --db-host=localhost --db-name=magentodb --db-user=magentouser --db-password=magentopass@  \
 --admin-firstname=Magento --admin-lastname=User --admin-email=nome@host.com.br \
 --admin-user=admin --admin-password=algumpassordlegal --language=pt_BR \
