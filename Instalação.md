@@ -10,8 +10,8 @@ A lista de pre requisitos para instalar o magento você pode ver aqui no site do
 
 * Composer
     Crie um projeto composer que contenha a lista de componentes que serão usados
-    Utilize o composer para atualizar as dependências de pacotes, utilize composer create-project para pegar pacote Magento `composer create-project --repository-url=https://repo.magento.com/ magento/project-community-edition .
-`
+    Utilize o composer para atualizar as dependências de pacotes, utilize composer create-project para pegar pacote Magento 
+`composer create-project --repository-url=https://repo.magento.com/ magento/project-community-edition .`
 
     Instale o magento utilizado o passo a passo ou utilize a linha de comando
     Faça o upgrade da aplicação e dos componentes utilizando o composer e a linha de comando
