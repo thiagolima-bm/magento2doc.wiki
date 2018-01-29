@@ -9,11 +9,13 @@ A lista de pre requisitos para instalar o magento você pode ver aqui no site do
     3. Instale o magento utilizado o passo a passo ou utilize a linha de comando ou faça o upgrade da aplicação e dos componentes utilizando o composer e a linha de comando
 
 * Composer
-    Crie um projeto composer que contenha a lista de componentes que serão usados
-    Utilize o composer para atualizar as dependências de pacotes, utilize composer create-project para pegar pacote Magento
-    `composer create-project --repository-url=https://repo.magento.com/ magento/project-community-edition .` 
-    Instale o magento utilizado o passo a passo ou utilize a linha de comando
-    Faça o upgrade da aplicação e dos componentes utilizando o composer e a linha de comando
+    `composer create-project --repository-url=https://repo.magento.com/ magento/project-community-edition .`
+    `php bin/magento setup:install --base-url=http://m2.wishtech.com.br/ \
+--db-host=localhost --db-name=magentodb --db-user=magentouser --db-password=magentopass@  \
+--admin-firstname=Magento --admin-lastname=User --admin-email=nome@host.com.br \
+--admin-user=admin --admin-password=algumpassordlegal --language=pt_BR \
+--currency=BRL --timezone=America/Sao_Paulo --use-rewrites=1` 
+   
 
 * Github
 
