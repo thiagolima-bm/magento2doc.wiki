@@ -9,6 +9,7 @@ A lista de pre requisitos para instalar o magento você pode ver aqui no site do
     3. Instale o magento utilizado o passo a passo ou utilize a linha de comando ou faça o upgrade da aplicação e dos componentes utilizando o composer e a linha de comando
 
 * Composer
+
     1. `composer create-project --repository-url=https://repo.magento.com/ magento/project-community-edition .`
     2. `cd project-community-edition`
     3. `php bin/magento setup:install --base-url=http://urldasualoja.com.br/ \
@@ -17,15 +18,13 @@ A lista de pre requisitos para instalar o magento você pode ver aqui no site do
 --admin-user=admin --admin-password=algumpassordlegal --language=pt_BR \
 --currency=BRL --timezone=America/Sao_Paulo --use-rewrites=1` 
    
-
-* Github
-
-Este modo é sugestivamente utilizado para quem quer ser contribuidor. Caso não seja o seu perfil, você pode ignorar este método.
+* Github*
 
     1. Clone o Magento 2 no repositório do github
     2. Utilize o composer para atualizar as dependências de pacotes
     3. Instale o magento utilizado o passo a passo ou utilize a linha de comando
     4. Faça o upgrade da aplicação e dos componentes utilizando o composer e a linha de comando
+** Este modo é sugestivamente utilizado para quem quer ser contribuidor. Caso não seja o seu perfil, você pode ignorar este método.
 
 Para obter os pacotes do Magento Open Source ou Magento Commerce, você precisa acessar o repositório repo.magento.com, onde os pacotes do composer estao guardados. Para se autenticar você precisa obter uma chave de acesso.
 
