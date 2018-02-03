@@ -7,7 +7,7 @@ Esta seção contém informações para desenvolvedores que desejam saber mais s
   - Dependency injection
   - ObjectManager
   - Events and observers
-  - Factories
+  - [Factories](https://github.com/thiagolima-bm/magento2doc/wiki/Factories)
   - Proxies
   - Code generation
   - EAV and extension attributes
