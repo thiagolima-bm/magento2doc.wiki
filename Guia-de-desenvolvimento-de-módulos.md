@@ -2,8 +2,8 @@ Esta seção é destinada ao desenvolvimento com exemplos práticos: criação d
 
 ### Tópicos
 
-- Customer
-- Product
+- Cliente
+- Produto
 - Checkout
-  - Shipping
-  - Payment
+  - [Método de Entrega](https://github.com/thiagolima-bm/magento2doc/wiki/Esqueleto-de-módulo-de-entrega)
+  - [Método de Pagamento](https://github.com/thiagolima-bm/magento2doc/wiki/Esqueleto-de-m%C3%B3dulo-de-pagamento)
