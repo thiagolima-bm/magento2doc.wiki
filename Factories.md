@@ -1,6 +1,6 @@
 Factories são classes de serviço que instanciam classes não injetáveis, isto é, classes que representam uma entidade do banco de dados. Elas criam uma camada de abstração entre o gerenciador de objetos e o código do negócio.
 
-Relação com o gerenciador de objetos
+### Relação com o gerenciador de objetos
 A classe `Magento\Framework\ObjectManager` é responsável por instanciar objetos no Magento. Mas, no Magento é proibido depender e/ou usar diretamente o gerenciador de objetos no seu código.
 As factories são uma exceção a esta regra porque eles requerem o gerenciador de objetos para instanciar modelos específicos.
 
