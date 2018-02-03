@@ -14,6 +14,28 @@ use Magento\Customer\Model\Context as CustomerContext;
 
 class Customer implements CustomerInterface
 {
+
+    /**
+     * Customer constructor.
+     * @param CustomerRepositoryInterface $customerRepository
+     * @param Session $generalSession
+     * @param CustomerSession $customerSession
+     * @param SaveHandler $saveHandler
+     * @param Context $context
+     */
+    public function __construct(
+        CustomerRepositoryInterface $customerRepository,
+        Session $generalSession,
+        CustomerSession $customerSession,
+        SaveHandler $saveHandler,
+        Context $context
+    ) {
+        $this->customerRepository = $customerRepository;
+        $this->generalSession = $generalSession;
+        $this->customerSession = $customerSession;
+        $this->saveHandler = $saveHandler;
+        $this->httpContext = $context;
+    }
     .
     .
     .
@@ -48,3 +70,4 @@ class Customer implements CustomerInterface
     }
 }
 ```
+Neste trecho de código, você consegue recurerar o apenas o do usuário, mas é possível recuperar qualquer outra sessão utilizando o método getData da classe `Magento\Framework\Session\SessionManager`.
