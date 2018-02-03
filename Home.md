@@ -6,5 +6,5 @@ Conteúdo
 * [Guia de desenvolvimento](https://github.com/thiagolima-bm/magento2doc/wiki/Guia-de-desenvolvimento)
 * [Cache](https://github.com/thiagolima-bm/magento2doc/wiki/Cache)
 * [Dicas](https://github.com/thiagolima-bm/magento2doc/wiki/Dicas)
-* [Normas de codificação Magento (coding standard)](https://github.com/thiagolima-bm/magento2doc/wiki/Normas-de-codificação-Magento)
+
 
