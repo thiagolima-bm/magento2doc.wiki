@@ -1,5 +1,5 @@
 Esta seção é destinada ao cache.
-* [Como recuperar sessoes](#como-recuperar-o-id-do-cliente)
+* [Como recuperar sessoes](#como-recuperar-sessoes)
 
 ## Como recuperar sessoes
 
