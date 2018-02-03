@@ -1,6 +1,7 @@
 Esta seção é destinada ao cache.
+* [Como recuperar sessoes](#como-recuperar-o-id-do-cliente)
 
-## Como recuperar o id do cliente
+## Como recuperar sessoes
 
 Para melhorar a perfomance as sessoes do php não são carregadas onde o cache está ativado. Assim, você não consegue carregar o id do usuário utilizando a classe `Magento\Customer\Model\Session`.
 
