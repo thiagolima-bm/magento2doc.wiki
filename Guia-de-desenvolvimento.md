@@ -4,7 +4,7 @@ Esta seção contém informações para desenvolvedores que desejam saber mais s
   - Service contracts
   - Public interterfaces & APIs
   - Service contract design patterns
-  - Dependency injection
+  - [Dependency injection](https://github.com/thiagolima-bm/magento2doc/wiki/Injeção-de-dependencias)
   - ObjectManager
   - Events and observers
   - [Factories](https://github.com/thiagolima-bm/magento2doc/wiki/Factories)
