@@ -3,7 +3,8 @@ Aqui você encontrará dicas, problemas do dia a dia, guia de boas práticas e e
 
 Conteúdo
 * [Instalação](https://github.com/thiagolima-bm/magento2doc/wiki/Instalação)
-* [Guia de desenvolvimento](https://github.com/thiagolima-bm/magento2doc/wiki/Guia-de-desenvolvimento)
+* [Guia de desenvolvimento (DevDocs)](https://github.com/thiagolima-bm/magento2doc/wiki/Guia-de-desenvolvimento)
+* [Guia de desenvolvimento de Módulos](https://github.com/thiagolima-bm/magento2doc/wiki/Guia-de-desenvolvimento-de-modulos)
 * [Cache](https://github.com/thiagolima-bm/magento2doc/wiki/Cache)
 * [Dicas](https://github.com/thiagolima-bm/magento2doc/wiki/Dicas)
 
