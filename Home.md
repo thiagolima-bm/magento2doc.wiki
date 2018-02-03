@@ -3,4 +3,5 @@ Aqui você encontrará dicas, problemas do dia a dia, guia de boas práticas e e
 
 Conteúdo
 * [Instalação](https://github.com/thiagolima-bm/magento2doc/wiki/Instala%C3%A7%C3%A3o)
+* [Cache](https://github.com/thiagolima-bm/magento2doc/wiki/Cache)
 * [Dicas](https://github.com/thiagolima-bm/magento2doc/wiki/Dicas)
