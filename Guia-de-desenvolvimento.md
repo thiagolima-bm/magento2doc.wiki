@@ -1,0 +1,17 @@
+Esta seção contém informações para desenvolvedores que desejam saber mais sobre o desenvolvimento ou a modificação de componentes Magento. Com esse conhecimento, você pode estender ou personalizar qualquer um dos componentes existentes no Magento. Você também pode criar componentes que introduzam novas funcionalidades e distribuí-las para os comerciantes.
+
+- Desenvolvimento de componentes
+  - Service contracts
+  - Public interterfaces & APIs
+  - Service contract design patterns
+  - Dependency injection
+  - ObjectManager
+  - Events and observers
+  - Factories
+  - Proxies
+  - Code generation
+  - EAV and extension attributes
+  - Plugins
+  - Routing
+  - Indexing
+  - Adapters
