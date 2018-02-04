@@ -7,16 +7,16 @@ Neste tópico abordaremos como utilizar o injetor de dependências. Leia este ar
 ### Preference
 Vastamente utilizado para setar as interfaces.
 exemplo vendor/magento/module-catalog/etc/di.xml:8 :
-```xml
+```
     <preference for="Magento\Catalog\Api\Data\ProductInterface" type="Magento\Catalog\Model\Product" />
 ```
 
 > É totalmente desencorajado utilizar preference para classes do core.
-
-exmplo:
-```xml
-    <preference for="Vendor\CustomModule\Model\Product" type="Magento\Catalog\Model\Product" />
-```
+>
+> exmplo:
+> ```xml
+>    <preference for="Vendor\CustomModule\Model\Product" type="Magento\Catalog\Model\Product" />
+> ```
 
 ### Type
 
