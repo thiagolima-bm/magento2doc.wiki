@@ -1,7 +1,7 @@
 # (em edição)
 Tópicos relacionados ao framework em geral
 
-- di.xml
+- [di.xml](https://github.com/thiagolima-bm/magento2doc/wiki/di.xml)
 - Interfaces
   - DataInterfaces
   - RepositoryInterfaces
