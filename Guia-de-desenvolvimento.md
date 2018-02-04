@@ -12,7 +12,7 @@ Esta seção contém informações para desenvolvedores que desejam saber mais s
   - Proxies
   - Code generation
   - EAV and extension attributes
-  - Plugins
+  - [Plugins](https://github.com/thiagolima-bm/magento2doc/wiki/Plugins-(Interceptors))
   - Routing
   - Indexing
   - Adapters
