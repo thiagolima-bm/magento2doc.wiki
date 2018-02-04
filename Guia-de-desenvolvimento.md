@@ -1,7 +1,7 @@
 Esta seção contém informações para desenvolvedores que desejam saber mais sobre o desenvolvimento ou a modificação de componentes Magento. Com esse conhecimento, você pode estender ou personalizar qualquer um dos componentes existentes no Magento. Você também pode criar componentes que introduzam novas funcionalidades e distribuí-las para os comerciantes.
 
 - Desenvolvimento de componentes
-  - Service contracts
+  - [Contratos de serviço(Service contracts)](https://github.com/thiagolima-bm/magento2doc/wiki/Contratos-de-servi%C3%A7o-(Service-contracts))
   - Public interterfaces & APIs
   - Service contract design patterns
   - [Dependency injection](https://github.com/thiagolima-bm/magento2doc/wiki/Injeção-de-dependencias)
