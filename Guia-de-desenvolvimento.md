@@ -7,7 +7,7 @@ Esta seção contém informações para desenvolvedores que desejam saber mais s
   - [Dependency injection](https://github.com/thiagolima-bm/magento2doc/wiki/Injeção-de-dependencias)
     - [O arquivo di.xml](https://github.com/thiagolima-bm/magento2doc/wiki/O-injetor-de-dependências-di.xml)
   - ObjectManager
-  - Events and observers
+  - [Events and observers](https://github.com/thiagolima-bm/magento2doc/wiki/Eventos-e-observadores-(Events-and-observers))
   - [Factories](https://github.com/thiagolima-bm/magento2doc/wiki/Factories)
   - Proxies
   - Code generation
