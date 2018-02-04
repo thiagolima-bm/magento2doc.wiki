@@ -1,7 +1,7 @@
 Esta seção é destinada ao desenvolvimento com exemplos práticos: criação de módulos e customizações em geral. 
 
 ### Tópicos
-
+- [Composer](https://github.com/thiagolima-bm/magento2doc/wiki/Estrutura-do-composer-para-componentes-do-Magento-2)
 - Cliente
 - Produto
 - Checkout
