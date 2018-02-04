@@ -35,6 +35,75 @@ class A
 }
 ```
 
+### Tipos de argumento
+
+`object`
+
+**Formato do nó:**
+
+`<argument xsi:type="object">{typeName}</argument>`
+
+`<argument xsi:type="object" shared="{shared}">{typeName}</argument>`
+
+Cria uma instância de tipo _typeName_ e passa-o como um argumento. Você pode passar qualquer nome de classe, nome de interface ou um tipo virtual como _typeName_.
+
+Setting the shared property defines the lifestyle of a created instance. See object lifestyle configuration.
+
+***
+`string`
+
+**Formato do nó:**
+
+`<argument xsi:type="string">{strValue}</argument>`
+
+`<argument xsi:type="string" translate="true">{strValue}</argument>`
+
+O Magento interpreta qualquer valor para este nó de argumento como uma string.
+
+***
+
+`boolean`
+
+**Formato do nó:**
+
+`<argument xsi:type="boolean">{boolValue}</argument>`
+
+Magento converte qualquer valor para este nó de argumento em booleano. Veja a tabela abaixo:
+
+Tipo de entrada | Dados | Valor booleano
+--- | --- | ---
+Boolean	| true	| true
+Boolean	| false	| false
+String	| “true”* | true
+String	| “false”* | false
+String	| “1” | true
+String	| “0” | false
+Integer	| 1 | true
+Integer	| 0 | false
+
+*Esses String literais são _case-sensitive_
+
+***
+
+`number`
+
+**Formato do nó:**
+
+`<argument xsi:type="number">{numericValue}</argument>`
+
+Valores aceitáveis para este tipo incluem:: inteiros, flutuantes, ou [numeric strings](http://us3.php.net/is_numeric).
+
+***
+
+`init_parameter`
+
+**Formato do nó:**
+
+`<argument xsi:type="init_parameter">{Constant::NAME}</argument>`
+
+Este é o argumento de inicialização da aplicação global representado por `Constant::NAME`.
+
+
 Fontes:
 
 [Magento DevDocs](http://devdocs.magento.com/guides/v2.0/extension-dev-guide/build/di-xml-file.html)
