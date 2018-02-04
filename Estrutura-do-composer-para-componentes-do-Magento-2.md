@@ -1,0 +1,1 @@
+Estrutura do composer para componentes do Magento 2
