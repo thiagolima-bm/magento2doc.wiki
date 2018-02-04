@@ -51,7 +51,6 @@ Você pode usar métodos anteriores para modificar os argumentos de método obse
 A seguir está um exemplo de um médoto anterior modficando o argumento $name antes passado no método observado setName.
 
 ```php
-
 namespace My\Module\Plugin;
 
 use \Magento\Catalog\Model\Product;
@@ -74,7 +73,6 @@ Estes métodos podem ser usados para modificar os resultados de um método obser
 A seguir, um exemplo de um método posterior modificando o retorno do valor $result da chamada de método observado.
 
 ```php
-
 namespace My\Module\Plugin;
 
 use Magento\Catalog\Model\Product;
@@ -113,5 +111,104 @@ class ProductPlugin
         return $returnValue;
     }
 }
-
 ```
+
+Quando você junta um método que aceita argumentos, seu plugin também precisa aceitar estes argumentos e você precisa passá-los adiante quando você invoca o callable `proceed`. Você precisa ser cuidadoso para combinar a assinatura original do método com atenção aos parâmetros padrões e tipagem.
+
+Por exemplo, o seguinte código define um parâmetro do tipo SomeType que é anulável.
+
+```php
+namespace My\Module\Model;
+
+class MyUtility
+{
+    public function save(SomeType $obj = null)
+    {
+        //do something
+    }
+}
+```
+
+Se você junto este método com um plugin como o seguinte:
+
+```php
+namespace My\Module\Plugin;
+
+use My\Module\Model\MyUtility;
+use My\Module\Model\SomeType;
+
+class MyUtilityPlugin
+{
+    public function aroundSave(
+        MyUtility $subject,
+        callable $proceed,
+        SomeType $obj
+    ) {
+        //do something
+    }
+}
+```
+
+Observe que está faltando o = null. Agora, se o método original fosse chamado com null, PHP poderia lançar um erro fatal porque o seu plugin não aceita nulo.
+
+Também é válido perceber que você é responsável por passar os argumentos do plugin para o callable proceed. Se você não está usando/modificando os argumentos, você pode usar variadics e argumento unpacking para alcancar isto facilmente:
+
+```php
+namespace My\Module\Plugin;
+
+use \My\Module\Model\MyUtility;
+
+class MyUtilityPlugin
+{
+    public function aroundSave(MyUtility $subject, callable $proceed, ...$args)
+    {
+        //do something
+        $proceed(...$args);
+    }
+}
+```
+
+### Priorizando plugins
+
+A propriedade sortOrder para plugins determinam quando seus métodos antes, depois e acerca sao chamados quando vários plugins estão observado o mesmo método.
+
+A regra de priorização para os plugins sao:
+
+- Prioridade de execução do método observado, plugins serão executados da menor para maior ordem (sortOrder) 
+  - Durante cada execução de um plugin, o método “anterior” do plugin corrente antes é executado primeiro
+  - Após a execução do método anterior, o método acerca do plugin corrente será embrulhado executará próximo plugin ou método observado.
+- Seguindo a execução do método observado, os corrente serão executados da menor para a maior ordem.
+  - Durante a execução de cada plugin, o plugin corrente primeiro finalizará o método acerca
+  - Quando o método acerca estiver completo, o plugin executará seu método “depois” seguindo para o próximo plugin.
+
+Exemplo:
+
+ x | Plugin A | Plugin B | Plugin C
+--- | --- | --- | ---
+sortOrder | 10 | 20 | 30
+before | beforeDispatch() | beforeDispatch() | beforeDispatch()
+around |  | aroundDispatch() | aroundDispatch()
+after | afterDispatch() | afterDispatch() | afterDispatch()
+
+O fluxo de execução será o seguinte:
+
+- PluginA::beforeDispatch()
+- PluginB::beforeDispatch()
+- PluginB::aroundDispatch() (Only the first half until callable is called)
+  - PluginC::beforeDispatch()
+  - PluginC::aroundDispatch() (Only the first half until callable is called)
+    - Action::dispatch()
+  - PluginC::aroundDispatch() (Only the second half after callable is called)
+  - PluginC::afterDispatch()
+- PluginB::aroundDispatch() (Only the second half after callable is called)
+- PluginB::afterDispatch()
+- PluginA::afterDispatch()
+
+### Configuração de herança
+Todos os plugins adicionados a interfaces e classes herdadas serão adicionados às classes que implementam ou herdam tais classes e interfaces.
+
+Plugins definidos com escopo global serão aplicados quando o sistema estiver em uma área específica (ex: frontend, adminhtml, etc). A configuração destes plugins globais podem ser estendidas ou sobrescritas através do `di.xml` de cada área.
+
+Por exemplo, o desenvolvedor pode desabilitar um plugin global na área backend, desabilitando-o no `di.xml` específico para a área do adminhtml.
+
+
