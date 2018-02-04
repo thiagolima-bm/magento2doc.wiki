@@ -6,7 +6,7 @@ Conteúdo
 * [Guia de desenvolvimento (DevDocs)](https://github.com/thiagolima-bm/magento2doc/wiki/Guia-de-desenvolvimento)
 * [Guia de desenvolvimento de Módulos](https://github.com/thiagolima-bm/magento2doc/wiki/Guia-de-desenvolvimento-de-módulos)
 * [Magento Framework](https://github.com/thiagolima-bm/magento2doc/wiki/Magento-Framework)
-* [Cache](https://github.com/thiagolima-bm/magento2doc/wiki/Cache)
+* [Boas Práticas](https://github.com/thiagolima-bm/magento2doc/wiki/Boas-práticas)
 * [Dicas](https://github.com/thiagolima-bm/magento2doc/wiki/Dicas)
 
 
