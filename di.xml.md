@@ -2,7 +2,6 @@ Neste tópico abordaremos como utilizar o injetor de dependências. Leia este ar
 
 - [`<preference>`](#preference)
 - [`<type>`](#type)
-- [`<virtualType>`](#virtual-type)
 
 ### Preference
 Vastamente utilizado para setar as interfaces.
@@ -18,6 +17,7 @@ exemplo vendor/magento/module-catalog/etc/di.xml:8 :
 >    <preference for="Vendor\CustomModule\Model\Product" type="Magento\Catalog\Model\Product" />
 > ```
 
+
 ### Type
 
 Além de servir como injetor de argumentos, também é muito utilizado para setar plugins
@@ -28,5 +28,3 @@ exemplo vendor/magento/module-catalog/etc/di.xml:226 :
         <plugin name="priceIndexerOnWebsiteDelete" type="Magento\Catalog\Model\Indexer\Product\Price\Plugin\Website"/>
 </type>
 ```
-
-### Virtual Type
