@@ -11,3 +11,5 @@ Eventos cíclicos ocorrem quando o seu observador chama um método de um objeto 
 
 ### Não confie na ordem de invocação
 Seu observador não deve fazer suposições sobre a ordem em que ele ser invocado ou não deve confiar na execução de outro observador. Observadores que ouvem ao mesmo evento podem ser invocados em qualquer ordem quando o evento é despachado.   
+
+[Boas práticas](https://github.com/thiagolima-bm/magento2doc/wiki/Boas-pr%C3%A1ticas)
