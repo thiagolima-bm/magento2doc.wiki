@@ -1,3 +1,4 @@
+# (em edição)
 Clientes da plataforma Magento precisam de notificações sobre mudanças significativas para as suas extensões instaladas e customizações quando eles atualizam a instalação do Magento.
 
 Para alcançar isto, todos os módulos de terceiros precisam seguir as seguintes regras:
