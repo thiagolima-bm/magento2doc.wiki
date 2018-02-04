@@ -22,5 +22,5 @@ Estes contratos asseguram uma API permanente e bem definida que outros módulos 
 Entidades de dados são um benefício a parte dos contratos de serviço. As tabelas das base de dados que normalmente suportam estas entidades podem ser complicadas. Por exemplo, alguns atributos podem estar gravados em uma tabela EAV, entao um conjunto de tabelas MySQL podem definir uma única entidade de dados. Entidade de dados com um contrato de serviço revelam um modelo de dados mais simples que o modelo de dados implicito em um esquema de dados relacional. Eventualmente vocÊ estará apto a usar diferente tecnologias de armazenamento para diferentes coleções de dados. Por exemplo, você poderia usar um banco de dados NoSQL para substituir as tabelas de produtos.
 
 ### Usando a tag @api
-A compatibilidade de versões pode ser indicada pelo uso da tag `@api`. Para mais informações, veja em [Backward compatibility](https://github.com/thiagolima-bm/magento2doc/wiki/Compatibilidade-de-vers%C3%B5es-(Backward-compatibility)).
+A compatibilidade de versões pode ser indicada pelo uso da tag `@api`. Para mais informações, veja em [Compatibilidade de versões(Backward compatibility)](https://github.com/thiagolima-bm/magento2doc/wiki/Compatibilidade-de-vers%C3%B5es-(Backward-compatibility)).
 
