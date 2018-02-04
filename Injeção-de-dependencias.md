@@ -61,6 +61,8 @@ Quando um objecto precisa utilizar uma dependência, você pode usar o método d
 * Novos objetos não devem ter um parâmetro que referencia um objeto injetável e nem devem requisitar um no seu construtor
 * Classes não devem solicitar o gerenciador de objetos elas mesmas ser passado como uma dependência no construtor. A única exceção a está regra sao factories customizadas com mais necessidades elaboradas que factories autogeradas.
 O gerenciador de objetos pode ser usado em testes de integração para organizar o ambiente de testes.
+
+Próximo tópico: [O injetor de dependências di.xml](https://github.com/thiagolima-bm/magento2doc/wiki/O-injetor-de-depend%C3%AAncias-di.xml)
  
 
 Fonte:
