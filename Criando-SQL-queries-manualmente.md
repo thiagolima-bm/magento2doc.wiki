@@ -5,6 +5,7 @@ Exemplo:
 
 ```php
 use Magento\Framework\App\ResourceConnection;
+
 class MinhaClasse
 {
     public function __constructor(ResourceConnection $resource)
@@ -14,6 +15,7 @@ class MinhaClasse
     
     public function executeQuery()
     {
+        $tableName = $this->connection->getTableName('cataloginventory_stock_item');
         $this->connection->query(
             /** @lang MYSQL */
             "UPDATE $tableName SET qty=:qty WHERE product_id=:product_id",
