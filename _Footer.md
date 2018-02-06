@@ -6,3 +6,4 @@ Conteúdo
 * [Boas Práticas](https://github.com/thiagolima-bm/magento2doc/wiki/Boas-práticas)
 * [Dicas](https://github.com/thiagolima-bm/magento2doc/wiki/Dicas)
 
+<a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgithub.com%2Fthiagolima-bm%2Fmagento2doc%2Fwiki&amp;src=sdkpreparse" target="_blank">Compartilhe no Facebook</a> | <a href="https://twitter.com/home?status=https%3A//github.com/thiagolima-bm/magento2doc/wiki">Compartilhe no Twitter</a> | <a href="https://plus.google.com/share?url=https%3A//github.com/thiagolima-bm/magento2doc/wiki">Compartilhe no Google+</a>
