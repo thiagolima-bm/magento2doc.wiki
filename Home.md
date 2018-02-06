@@ -10,4 +10,4 @@ Conteúdo
 * [Dicas](https://github.com/thiagolima-bm/magento2doc/wiki/Dicas)
 
 
-Compartilhe: [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgithub.com%2Fthiagolima-bm%2Fmagento2doc%2Fwiki&amp;src=sdkpreparse)
+Compartilhe: <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgithub.com%2Fthiagolima-bm%2Fmagento2doc%2Fwiki&amp;src=sdkpreparse" target="_blank">Facebook</a>
