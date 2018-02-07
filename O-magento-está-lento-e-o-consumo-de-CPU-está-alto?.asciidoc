@@ -1,0 +1,155 @@
+Se o seu magento está lento e o consumo da CPU está alto, este mode ser um dos motivos.
+
+### Visão geral do problema
+
+Percebemos que as tarefas programadas executadas pelo cron são mais lentas e lentas em alguns dos nossos servidores e em nossos ambientes locais com projetos Magento 2. Após a nossa investigação, encontramos a causa disso dentro da tabela cron_schedule. 
+
+Alguns dos horários permanecem no estado de "execução", esses horários bloquearam a execução de outros horários pendentes com o mesmo código de trabalho, para que não sejam executados, eles não serão marcados como perdidos e o número desses cronogramas crescerá permanentemente o que é o cron principal : corre para trabalhar mais devagar e mais lento. 
+
+Nós também descobrimos que há mais usuários do Magento com a crescente tabela cron_cron schedule, e já existe um problema criado no magento github https://github.com/magento/magento2/issues/11002.
+Esperamos que esta questão seja corrigida em uma atualização próxima do Magento 2, mas, por esse momento, estamos resolvendo o problema nós mesmos.
+
+Vamos dar uma olhada em algumas linhas na tabela cron_schedule:
+
+```
+| 112044 | sales_send_order_creditmemo_emails | running | NULL | 2018-01-27 11:23:02 | 2018-01-27 11:28:00
+| 112045 | sales_send_order_creditmemo_emails | pending | NULL | 2018-01-27 11:23:02 | 2018-01-27 11:29:00
+| 112046 | sales_send_order_creditmemo_emails | pending | NULL | 2018-01-27 11:23:02 | 2018-01-27 11:30:00
+| 112047 | sales_send_order_creditmemo_emails | pending | NULL | 2018-01-27 11:23:02 | 2018-01-27 11:31:00
+| 112048 | sales_send_order_creditmemo_emails | pending | NULL | 2018-01-27 11:23:02 | 2018-01-27 11:32:00
+| 112049 | sales_send_order_creditmemo_emails | pending | NULL | 2018-01-27 11:23:02 | 2018-01-27 11:33:00
+| 112050 | sales_send_order_creditmemo_emails | pending | NULL | 2018-01-27 11:23:02 | 2018-01-27 11:34:00
+| 112051 | sales_send_order_creditmemo_emails | pending | NULL | 2018-01-27 11:23:02 | 2018-01-27 11:35:00
+```
+
+### Motivo
+
+Shedules permanece no estado "em execução" quando a tarefa de programação não foi concluída. Pode acontecer que o cronograma nunca termine, por exemplo:
+
+    - algo deu errado no servidor do site
+    - Ocorreu um erro de aplicação crítica
+    - servidor ou máquina virtual foi encerrado durante a execução da programação
+
+No Magento 2, alguns trabalhos de programação estão sendo executados a cada 1 minuto, então, se você está parando ou reiniciando seu servidor, é muito provável que um dos trabalhos de programação esteja sendo executado ao mesmo tempo, e ele permanecerá "em execução" para sempre.
+
+Agora, quando sabemos por que os horários podem ficar no estado de "execução", vamos verificar por que a tabela cron_schedule está crescendo.
+
+Podemos encontrar a lógica das execuções de programação na classe `Magento\Cron\Observer\ProcessCronQueueObserver`, vamos ver o método `execute()`:
+
+    - recolher todos os horários pendentes (no estado "pendente")
+    - limpar velhas agendas - esquemas no status "sucesso", "faltando" ou "erro" são removidos se forem velhos (depende da configuração da vida útil do cronograma)
+    - gerar novos horários para futuras execuções (com status "pendente")
+    - iterar agendamentos pendentes e tentar executar seus trabalhos (veja abaixo parte do código)
+
+```php
+try {
+   if ($schedule->tryLockJob()) {
+         $this->_runJob($scheduledTime, $currentTime, $jobConfig, $schedule, $groupId);
+   }
+} catch (\Exception $e) {
+   ...
+}
+```
+
+
+O método `_runJob()`, está executando o cronograma ou está mudando o status do cronograma para "faltando" se é muito tarde para ser executado, mas esse método é chamado somente se `tryLockJob` for verdadeiro.
+O método `tryLockJob()` retorna verdadeiro somente se não houver agendamentos no estado "em execução" com o mesmo `job_code` como `$schedule`.
+
+Exemplo: reiniciamos o nosso servidor. Digamos que interrompemos a execução do cronograma "sales_send_order_emails", que não foi finalizado e permanece no estado "em execução".
+Após o reinício do servidor:
+
+    - nossa programação "em execução" não será excluída porque tem status "em execução"
+    - os próximos horários "sales_send_order_emails" serão gerados para futuras execuções (com status "pendente")
+    - método `tryLockJob()` será falso para todos os cronogramas "sales_send_order_emails"
+    - O método `_runJob()` não será chamado para qualquer agência "sales_send_order_emails", então eles não serão executados e não serão definidos como "perdidos".
+
+Como você pode ver neste exemplo, os horários com job_code "sales_send_order_emails" permanecerão no status "pendente" para sempre, mas novos horários ainda serão gerados, de modo que o cron_schedule da tabela crescerá e crescerá e o cron será mais lento e lento.
+
+### Solução
+
+Você pode verificar manualmente ou automaticamente a tabela cron_schedule nos bancos de dados do seu projeto e remover ou alterar status dos antigos cronogramas que eles executam.
+
+Você também pode usar nosso plugin. Ele define o status "erro" para todos os horários "em execução" que não foram finalizados em 3 horas (é suficiente para nossos casos).
+
+Você pode encontrar esta solução no github: https://github.com/Alekseon/CleanRunningJobs
+
+Se você deseja aplicar por você mesmo, abaixo Você pode encontrar o código de plugin. Sinta-se livre para usá-lo.
+
+Declaração do plugin:
+
+```xml
+<type name="Magento\Cron\Observer\ProcessCronQueueObserver">
+        <plugin name="FixOldRunningSchedulesPlugin" type="Alekseon\CronFix\Plugin\FixOldRunningSchedulesPlugin" sortOrder="20" />
+    </type>
+```
+
+Código do Plugin
+
+```php
+/**
+ * Copyright © Alekseon sp. z o.o.
+ * http://www.alekseon.com/
+ */
+namespace Alekseon\CronFix\Plugin;
+
+use \Magento\Cron\Observer\ProcessCronQueueObserver;
+/**
+ * @SuppressWarnings(PHPMD.CouplingBetweenObjects)
+ */
+class FixOldRunningSchedulesPlugin
+{
+    /**
+     * @var \Magento\Cron\Model\ScheduleFactory
+     */
+    private $scheduleFactory;
+    /**
+     * @var \Magento\Framework\Stdlib\DateTime\DateTime
+     */
+    private $dateTime;
+
+    /**
+     * FixOldRunningSchedules constructor.
+     * @param \Magento\Cron\Model\ScheduleFactory $scheduleFactory
+     * @param \Magento\Framework\Stdlib\DateTime\DateTime $dateTime
+     */
+    public function __construct(
+        \Magento\Cron\Model\ScheduleFactory $scheduleFactory,
+        \Magento\Framework\Stdlib\DateTime\DateTime $dateTime
+    ) {
+        $this->dateTime = $dateTime;
+        $this->scheduleFactory = $scheduleFactory;
+    }
+
+    /**
+     * @param $subject
+     * @param \Magento\Framework\Event\Observer $observer
+     * @return array
+     */
+    public function beforeExecute($subject, \Magento\Framework\Event\Observer $observer)
+    {
+        $runningLifetimeInMinutes = 180;
+
+        $runningSchedules = $this->scheduleFactory->create()->getCollection()->addFieldToFilter(
+            'status',
+            \Magento\Cron\Model\Schedule::STATUS_RUNNING
+        );
+
+        $runningTimeLimit = $this->dateTime->gmtTimestamp() - $runningLifetimeInMinutes * ProcessCronQueueObserver::SECONDS_IN_MINUTE;
+        foreach($runningSchedules as $schedule) {
+            if (strtotime($schedule->getExecutedAt()) < $runningTimeLimit) {
+                $schedule->setMessages(__('Schedule not finished after %1 minutes.', $runningLifetimeInMinutes));
+                $schedule->setStatus(\Magento\Cron\Model\Schedule::STATUS_ERROR);
+                $schedule->save();
+            }
+        }
+
+        return [$observer];
+    }
+}
+```
+
+
+Fonte:
+
+https://alekseon.com/en/blog/post/magento-2-slow-and-cpu-usage-gets-high-this-might-be-the-reason/
+
