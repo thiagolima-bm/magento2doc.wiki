@@ -1,4 +1,4 @@
-Uma das grandes novidades do Magento 2 são as Interfaces. Se você for analisar qualquer componente do core, verá que são muitas, dividadas em 2 grupos dados e serviços.
+Uma das grandes novidades do Magento 2 são as Interfaces. Se você for analisar qualquer componente do core, verá que são muitas, dividadas em 2 grupos: dados e serviços.
 
 Exemplos de Inteface de serviços:
 
