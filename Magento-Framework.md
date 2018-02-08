@@ -2,7 +2,7 @@
 Tópicos relacionados ao framework em geral
 
 - [di.xml](https://github.com/thiagolima-bm/magento2doc/wiki/di.xml)
-- Interfaces
+- [Interfaces](https://github.com/thiagolima-bm/magento2doc/wiki/Interfaces)
   - DataInterfaces
   - RepositoryInterfaces
   - SearchResultsInterface
