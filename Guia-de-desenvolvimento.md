@@ -10,7 +10,7 @@ Esta seção contém informações para desenvolvedores que desejam saber mais s
   - [Events and observers](https://github.com/thiagolima-bm/magento2doc/wiki/Eventos-e-observadores-(Events-and-observers))
   - [Factories](https://github.com/thiagolima-bm/magento2doc/wiki/Factories)
   - [Proxies](https://github.com/thiagolima-bm/magento2doc/wiki/DevDocs-Proxies)
-  - Code generation
+  - [Code generation](https://github.com/thiagolima-bm/magento2doc/wiki/Code-Generation)
   - EAV and extension attributes
   - [Plugins](https://github.com/thiagolima-bm/magento2doc/wiki/Plugins-(Interceptors))
   - Routing
