@@ -16,3 +16,7 @@ Esta seção contém informações para desenvolvedores que desejam saber mais s
   - Routing
   - Indexing
   - Adapters
+
+
+
+![Magento](http://devdocs.magento.com/i/m-logo.svg) ![](http://devdocs.magento.com/i/magento-logo.svg) ![](http://devdocs.magento.com/i/devdocs-logo.svg) 
