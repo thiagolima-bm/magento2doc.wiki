@@ -9,7 +9,7 @@ Esta seção contém informações para desenvolvedores que desejam saber mais s
   - [ObjectManager](https://github.com/thiagolima-bm/magento2doc/wiki/ObjectManager)
   - [Events and observers](https://github.com/thiagolima-bm/magento2doc/wiki/Eventos-e-observadores-(Events-and-observers))
   - [Factories](https://github.com/thiagolima-bm/magento2doc/wiki/Factories)
-  - Proxies
+  - [Proxies](https://github.com/thiagolima-bm/magento2doc/wiki/DevDocs-Proxies)
   - Code generation
   - EAV and extension attributes
   - [Plugins](https://github.com/thiagolima-bm/magento2doc/wiki/Plugins-(Interceptors))
