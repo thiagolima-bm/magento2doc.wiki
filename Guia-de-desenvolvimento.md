@@ -2,7 +2,7 @@ Esta seção contém informações para desenvolvedores que desejam saber mais s
 
 - Desenvolvimento de componentes
   - [Contratos de serviço(Service contracts)](https://github.com/thiagolima-bm/magento2doc/wiki/Contratos-de-servi%C3%A7o-(Service-contracts))
-  - Public interterfaces & APIs
+  - [Public interterfaces & APIs](https://github.com/thiagolima-bm/magento2doc/wiki/Public-interterfaces-&-APIs)
   - Service contract design patterns
   - [Dependency injection](https://github.com/thiagolima-bm/magento2doc/wiki/Injeção-de-dependencias)
     - [O arquivo di.xml](https://github.com/thiagolima-bm/magento2doc/wiki/O-injetor-de-dependências-di.xml)
