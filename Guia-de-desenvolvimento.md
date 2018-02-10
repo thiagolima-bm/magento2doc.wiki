@@ -6,7 +6,7 @@ Esta seção contém informações para desenvolvedores que desejam saber mais s
   - [Service contract design patterns](https://github.com/thiagolima-bm/magento2doc/wiki/Service-contract-design-patterns)
   - [Dependency injection](https://github.com/thiagolima-bm/magento2doc/wiki/Injeção-de-dependencias)
     - [O arquivo di.xml](https://github.com/thiagolima-bm/magento2doc/wiki/O-injetor-de-dependências-di.xml)
-  - ObjectManager
+  - [ObjectManager](https://github.com/thiagolima-bm/magento2doc/wiki/ObjectManager)
   - [Events and observers](https://github.com/thiagolima-bm/magento2doc/wiki/Eventos-e-observadores-(Events-and-observers))
   - [Factories](https://github.com/thiagolima-bm/magento2doc/wiki/Factories)
   - Proxies
