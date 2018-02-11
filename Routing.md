@@ -84,3 +84,9 @@ Para esta classe, o `Magento\Framework\App\ActionInterface` processa os pedidos 
 
 ### Roteador padrão
 Se um pedido não puder ser processado por qualquer roteador, o roteador padrão `Magento\Framework\App\Router\DefaultRouter` lista os manipuladores para processar essa solicitação. A classe `Magento\App\Router\NoRouteHandlerList` contém a lista de manipuladores.
+
+Fonte:
+
+![Magento](http://devdocs.magento.com/i/m-logo.svg) ![](http://devdocs.magento.com/i/magento-logo.svg) ![](http://devdocs.magento.com/i/devdocs-logo.svg) 
+
+[Routing](http://devdocs.magento.com/guides/v2.0/extension-dev-guide/routing.html)
