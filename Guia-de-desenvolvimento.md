@@ -15,7 +15,7 @@ Esta seção contém informações para desenvolvedores que desejam saber mais s
   - [Plugins](https://github.com/thiagolima-bm/magento2doc/wiki/Plugins-(Interceptors))
   - [Routing](https://github.com/thiagolima-bm/magento2doc/wiki/Routing)
   - Indexing
-  - Adapters
+  - [Adapters](https://github.com/thiagolima-bm/magento2doc/wiki/Adapters)
 
 
 
