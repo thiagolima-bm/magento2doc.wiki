@@ -13,7 +13,7 @@ Esta seção contém informações para desenvolvedores que desejam saber mais s
   - [Code generation](https://github.com/thiagolima-bm/magento2doc/wiki/Code-Generation)
   - EAV and extension attributes
   - [Plugins](https://github.com/thiagolima-bm/magento2doc/wiki/Plugins-(Interceptors))
-  - Routing
+  - [Routing](https://github.com/thiagolima-bm/magento2doc/wiki/Routing)
   - Indexing
   - Adapters
 
