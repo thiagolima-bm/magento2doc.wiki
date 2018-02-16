@@ -1,0 +1,1 @@
+ magento i18n:collect-phrases --output "Vendor/Module/i18n/pt_BR.csv"  Vendor/Module
