@@ -5,7 +5,6 @@ Vamos separa o desenvolvimento em 2 tópicos principais: frontend, backend e api
 - Backend 
   - Controles
   - Coleções
-  - Interfaces
   - Eventos
 - Frontend
   - Controles
