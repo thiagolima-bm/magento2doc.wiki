@@ -1,3 +1,5 @@
+> Aproveite e marque com uma estrela ![](https://image.prntscr.com/image/8XC4vtZ-Sbub_elw_9WBLw.png) esse repositório. Vamos chegar a 10000? 
+
 Conteúdo
 * [Instalação](https://github.com/thiagolima-bm/magento2doc/wiki/Instalação)
 * [Guia de desenvolvimento (DevDocs)](https://github.com/thiagolima-bm/magento2doc/wiki/Guia-de-desenvolvimento)
