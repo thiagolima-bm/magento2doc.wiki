@@ -1,6 +1,8 @@
 Seja bem vindo ao guia de desenvolvimento e boa práticas do magento 2.
 Aqui você encontrará dicas, problemas do dia a dia, guia de boas práticas e exemplos de código. Tudo para tornar a sua vida de desenvolvimento de magento mais simples e eficiente.
 
+> Aproveite e marque com uma estrela ![](https://image.prntscr.com/image/8XC4vtZ-Sbub_elw_9WBLw.png) esse repositório. Vamos chegar a 10000? 
+
 Conteúdo
 * [Instalação](https://github.com/thiagolima-bm/magento2doc/wiki/Instalação)
 * [Guia de desenvolvimento (DevDocs)](https://github.com/thiagolima-bm/magento2doc/wiki/Guia-de-desenvolvimento)
