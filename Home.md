@@ -7,7 +7,9 @@ Conteúdo
 * [Instalação](https://github.com/thiagolima-bm/magento2doc/wiki/Instalação)
 * [Guia de desenvolvimento (DevDocs)](https://github.com/thiagolima-bm/magento2doc/wiki/Guia-de-desenvolvimento)
 * [Guia de desenvolvimento de Módulos](https://github.com/thiagolima-bm/magento2doc/wiki/Guia-de-desenvolvimento-de-módulos)
-* [Magento Framework](https://github.com/thiagolima-bm/magento2doc/wiki/Magento-Framework)
+* Magento Framework
+  * [Teoria](https://github.com/thiagolima-bm/magento2doc/wiki/Magento-Framework)
+  * [Prática](https://github.com/thiagolima-bm/magento2doc/wiki/Magento-Framework-Na-Prática)
 * [Boas Práticas](https://github.com/thiagolima-bm/magento2doc/wiki/Boas-práticas)
 * [Dicas](https://github.com/thiagolima-bm/magento2doc/wiki/Dicas)
 
