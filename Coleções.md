@@ -72,4 +72,6 @@ Todos esses passos são importantes para evitar que você tenha um retrabalho ma
     }
 ```
 
-Mas não se preocupe com o tema `[Model]Repository` agora, ele será aboardado em outro capítulo.
+Mas não se preocupe com o tema [`[Model]Repository`](https://github.com/thiagolima-bm/magento2doc/wiki/%5BModel%5DRepository) agora, ele será aboardado em outro capítulo.
+
+Desta forma, você permitirá que outros componentes se comuniquem com a sua extensão de forma mais eficiente, permitindo que terceiros criem os parametros de filtragem e possam receber o resultado adequado.
