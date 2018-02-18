@@ -179,3 +179,4 @@ Caso você tenha alguma dúvida sobre a implementação de algumas das seguintes
 * [[Model]Interface](https://github.com/thiagolima-bm/magento2doc/wiki/%5BModel%5DInterface)
 * [[Model]Factory](https://github.com/thiagolima-bm/magento2doc/wiki/%5BModel%5DFactory)
 * [Resource[Model]](https://github.com/thiagolima-bm/magento2doc/wiki/Resource%5BModel%5D)
+* [[Model]RepositoryInterface](https://github.com/thiagolima-bm/magento2doc/wiki/%5BModel%5DRepositoryInterface)
