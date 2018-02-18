@@ -12,24 +12,45 @@ class [Model] extends AbstractModel implements [Model]Interface
 }
 ```
 
-Bla bla bla
+Assim como a interface `Vendor\Module\Api\Data\\[Model]Interface` a classe Vendor\Module\Model\[Model] basicamente conterá _`getters`_ e _`setters`_
 
 
-Classe completa:
+Veja como fica a classe completa:
+
 ```php
 namespace Vendor\Module\Model;
 
 use Magento\Framework\Model\AbstractModel;
-use Vendor\Module\Api\Data\\[Model]Interface;
 use Magento\Framework\Model\Context;
 use Magento\Framework\Registry;
 use Magento\Framework\Api\DataObjectHelper;
+use Vendor\Module\Api\Data\[Model]Interface;
 use Vendor\Module\Model\ResourceModel\[Model] as ResourceModel;
 use Vendor\Module\Model\ResourceModel\Report\Collection as ResourceCollection;
 use Vendor\Module\Api\Data\[Model]InterfaceFactory;
 
 class [Model] extends AbstractModel implements [Model]Interface
 {
+    /**
+     *  table field
+     */
+    const NAME = 'name';
+
+    /**
+     *  id table field
+     */
+    const MODEL_ID = 'model_id';
+
+    /**
+     * @var [Model]InterfaceFactory
+     */
+    private $modelDataFactory;
+
+    /**
+     * @var DataObjectHelper
+     */
+    private $dataObjectHelper;
+    
     /**
      * Report constructor.
      * @param Context $context
@@ -69,10 +90,31 @@ class [Model] extends AbstractModel implements [Model]Interface
     }
 
     /**
+     * Set id
+     *
+     * @param string $modelId
+     * @return \Vendor\Module\Api\Data\[Model]Interface
+     */
+    public function setId($modelId)
+    {
+        return $this->setData(self::MODEL_ID, $modelId);
+    }
+
+    /**
+     * Get name
+     *
+     * @return string
+     */
+    public function getId()
+    {
+        return $this->getData(self::MODEL_ID);
+    }
+
+    /**
      * Set name
      *
      * @param string $name
-     * @return \Ixia\CsvExport\Api\Data\ReportInterface
+     * @return \Vendor\Module\Api\Data\[Model]Interface
      */
     public function setName($name)
     {
@@ -91,4 +133,4 @@ class [Model] extends AbstractModel implements [Model]Interface
 }
 ```
 
-Podemos notar pelo método certa herança do magento 1 `_construct()`
+Podemos notar pelo método `_construct()` certa herança do Magento 1.
