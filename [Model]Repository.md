@@ -64,6 +64,7 @@ Os demais métodos são bem auto explicativos, veja como ficará a classe comple
 namespace Vendor\Module\Model;
 
 use Vendor\Module\Api\Data\[Model]Interface;
+use Vendor\Module\Model\[Model];
 use Vendor\Module\Model\[Model]Factory;
 use Vendor\Module\Model\ResourceModel\[Model] as Resource[Model];
 use Vendor\Module\Api\Data\[Model]SearchResultsInterfaceFactory;
