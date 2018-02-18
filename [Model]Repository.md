@@ -20,9 +20,9 @@ class [Model]Repository implements [Model]RepositoryInterface
 
 No construtor, vamos precisar injetar as seguintes classes:
 
-* Vendor\Module\Model\[Model]Factory
+* Vendor\Module\Model\\[Model]Factory
 * Vendor\Module\Model\ResourceModel\[Model]
-* Vendor\Module\Api\Data\[Model]SearchResultsInterfaceFactory
+* Vendor\Module\Api\Data\\[Model]SearchResultsInterfaceFactory
 * Magento\Framework\Api\SearchCriteria\CollectionProcessorInterface
 
 Ficando desta forma:
@@ -33,7 +33,7 @@ namespace Vendor\Module\Model;
 use Vendor\Module\Model\[Model]Factory;
 use Vendor\Module\Model\ResourceModel\[Model] as Resource[Model];
 use Vendor\Module\Api\Data\[Model]SearchResultsInterfaceFactory;
-use Magento\Framework\Api\SearchCriteria\CollectionProcessorInterface
+use Magento\Framework\Api\SearchCriteria\CollectionProcessorInterface;
 
 class [Model]Repository implements [Model]RepositoryInterface
 {
@@ -50,7 +50,7 @@ class [Model]Repository implements [Model]RepositoryInterface
         [Model]ResultsInterfaceFactory $searchResultsFactory,
         CollectionProcessorInterface $collectionProcessor
     ) {
-        $this->modelFactory = $reportFactory;
+        $this->modelFactory = $modelFactory;
         $this->resourceModel = $resourceModel;
         $this->searchResultsFactory = $searchResultsFactory;
         $this->collectionProcessor = $collectionProcessor;
@@ -67,7 +67,7 @@ use Vendor\Module\Api\Data\[Model]Interface;
 use Vendor\Module\Model\[Model]Factory;
 use Vendor\Module\Model\ResourceModel\[Model] as Resource[Model];
 use Vendor\Module\Api\Data\[Model]SearchResultsInterfaceFactory;
-use Magento\Framework\Api\SearchCriteria\CollectionProcessorInterface
+use Magento\Framework\Api\SearchCriteria\CollectionProcessorInterface;
 use Magento\Framework\Exception\CouldNotDeleteException;
 use Magento\Framework\Exception\CouldNotSaveException;
 use Magento\Framework\Exception\NoSuchEntityException;
@@ -87,7 +87,7 @@ class [Model]Repository implements [Model]RepositoryInterface
         [Model]ResultsInterfaceFactory $searchResultsFactory,
         CollectionProcessorInterface $collectionProcessor
     ) {
-        $this->modelFactory = $reportFactory;
+        $this->modelFactory = $modelFactory;
         $this->resourceModel = $resourceModel;
         $this->searchResultsFactory = $searchResultsFactory;
         $this->collectionProcessor = $collectionProcessor;
@@ -109,7 +109,7 @@ class [Model]Repository implements [Model]RepositoryInterface
     }
 
     /**
-     * Save Report
+     * Save Model
      *
      * @param [Model]Interface $model
      * @return [Model]Interface
@@ -129,7 +129,7 @@ class [Model]Repository implements [Model]RepositoryInterface
     /**
      * Delete model
      *
-     * @param [Model]Interface $report
+     * @param [Model]Interface $model
      * @return bool
      * @throws CouldNotDeleteException
      */
@@ -169,7 +169,7 @@ class [Model]Repository implements [Model]RepositoryInterface
         if (!$model->getId()) {
             throw new NoSuchEntityException(__('Model with id "%1" does not exist.', $modelId));
         }
-        return $report;
+        return $model;
     }
 ```
 
