@@ -1,4 +1,6 @@
-As classes modelo são umas das classes mais básicas e mais importantes de todas :) Esta classe tão especial extende a classe <a href="https://github.com/magento/magento2/blob/2.2-develop/lib/internal/Magento/Framework/Model/AbstractModel.php">`Magento\Framework\Model\AbstractModel`</a> e implementa a interface <a href="https://github.com/thiagolima-bm/magento2doc/wiki/%5BModel%5DInterface">`Vendor\Module\Api\Data\[Model]Interface`</a>
+As classes modelo são umas das classes mais básicas e mais importantes de todas :) 
+
+Esta classe tão especial extende a classe <a href="https://github.com/magento/magento2/blob/2.2-develop/lib/internal/Magento/Framework/Model/AbstractModel.php">`Magento\Framework\Model\AbstractModel`</a> e implementa a interface <a href="https://github.com/thiagolima-bm/magento2doc/wiki/%5BModel%5DInterface">`Vendor\Module\Api\Data\[Model]Interface`</a>
 
 ```php
 namespace Vendor\Module\Model;
