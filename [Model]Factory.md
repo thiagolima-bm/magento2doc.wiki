@@ -1,1 +1,1 @@
-[Model]Factory
+[Model]Factory é uma classe auto gerada. Caso você ainda não saiba como funcionam as classes auto geradas, dê uma lida em [Factories](https://github.com/thiagolima-bm/magento2doc/wiki/Factories)
