@@ -1,3 +1,11 @@
+# Estou concorrendo a moderador do canal magento no stackexchange.com
+Conto com o seu voto, basta clicar na setinha pra cima, do lado do meu nome :)
+
+https://magento.meta.stackexchange.com/questions/2291/2018-moderator-election-qa-questionnaire
+![](https://raw.githubusercontent.com/thiagolima-bm/magento2doc/master/images/stackexchange.png)
+
+
+
 Seja bem vindo ao guia de desenvolvimento e boa práticas do magento 2.
 Aqui você encontrará dicas, problemas do dia a dia, guia de boas práticas e exemplos de código. Tudo para tornar a sua vida de desenvolvimento de magento mais simples e eficiente.
 
