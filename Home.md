@@ -14,13 +14,4 @@ Conteúdo
 * [Dicas](https://github.com/thiagolima-bm/magento2doc/wiki/Dicas)
 
 
-
-# Estou concorrendo a moderador do canal magento no stackexchange.com
-Conto com o seu voto, basta clicar na setinha pra cima, do lado do meu nome :)
-
-https://magento.meta.stackexchange.com/questions/2291/2018-moderator-election-qa-questionnaire/2293#2293
-
-![](https://raw.githubusercontent.com/thiagolima-bm/magento2doc/master/images/stackexchange.png)
-
-
 <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgithub.com%2Fthiagolima-bm%2Fmagento2doc%2Fwiki&amp;src=sdkpreparse" target="_blank">Compartilhe no Facebook</a> | <a href="https://twitter.com/home?status=https%3A//github.com/thiagolima-bm/magento2doc/wiki">Compartilhe no Twitter</a> | <a href="https://plus.google.com/share?url=https%3A//github.com/thiagolima-bm/magento2doc/wiki">Compartilhe no Google+</a>
