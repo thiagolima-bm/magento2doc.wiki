@@ -148,7 +148,7 @@ interface CustomStatusInterface
 }
 ```
 
-Com essa estrutura, você só precisa injetar a classe StatusManager no seu observer, plugin ou onde lhe mais conveniente.
+Com essa estrutura, você só precisa injetar a classe _**BehaviourManager**_ no seu observer, plugin ou onde lhe mais conveniente.
 
 ```php
 <?php
