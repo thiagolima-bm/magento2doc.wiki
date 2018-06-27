@@ -92,7 +92,7 @@ class StatusBBehavior extends Behaviour
 }
 ```
 
-criar uma classe **_****BehaviourManager****_** responsável por controlar os compoartamentos
+Criar uma classe **_****BehaviourManager****_** responsável por controlar os compoartamentos
 
 ```php
 namespace Some\Module\Model\Status;
@@ -135,7 +135,7 @@ class BehaviourManager
 }
 ```
 
-E uma interface para conter os status customizados.
+E para fechar, uma interface para conter o valor dos status customizados.
 
 
 ```php
@@ -148,7 +148,7 @@ interface CustomStatusInterface
 }
 ```
 
-Com essa estrutura, você só precisa injetar a classe _**BehaviourManager**_ no seu observer, plugin ou onde lhe mais conveniente.
+Com essa estrutura, você só precisa injetar a classe _**BehaviourManager**_ no seu observer, plugin ou for mais conveniente na sua aplicação.
 
 ```php
 <?php
